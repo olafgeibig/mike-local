@@ -1,0 +1,32 @@
+[package]
+name = "mike-local"
+version = "0.1.0"
+edition = "2021"
+description = "Local BLE client for soundcore Work (D3200) voice recorders: bind, list, fetch, delete — no cloud"
+license = "MIT"
+
+[[bin]]
+name = "mike-local"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+aes = "0.8"
+btleplug = "0.11"
+chrono = "0.4"
+cipher = "0.4"
+clap = { version = "4", features = ["derive"] }
+ctr = "0.9"
+env_logger = "0.11"
+futures = "0.3"
+hex = "0.4"
+hkdf = "0.12"
+log = "0.4"
+p256 = { version = "0.13", features = ["ecdh"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "fs", "process"] }
+uuid = "1"
